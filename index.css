@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: gray;
+
+}
+
+.find{
+    background-color: #fafafa;
+    width: 500px;
+    padding: 20px;
+    margin: 100px auto;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.find__button{
+    background-color: rgb(88, 217, 221);
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    width: 100px;
+    color: #fafafa;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+
+
+.find__button:hover{
+    width: 110px;
+    padding: 10px;
+}
+
+.find__input{
+    height: 30px;
+    width: 300px;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.loader {
+    width: max-content;
+    margin: 0 auto;
+    height: 20px;
+    font-size: 30px;
+    color: white;
+    display: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+.user{
+    margin: 0 auto;
+    width: 800px;
+    background-color: #fafafa;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    display: none;
+}
+
+.user__img{
+    width: 200px;
+}
+
+.user__info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    width: 500px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.user__info li{
+    display: flex;
+    justify-content: space-between;
+    min-width: 0;
+}
+
+.user__info span{
+    font-weight: bold;
+}
+
